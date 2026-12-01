@@ -13,6 +13,6 @@ fn main() {
             saved.push((number, 0));
         }
     }
-    saved.sort_by_key(|(_,b)|{-(*b as i32)});
+    saved.sort_by_key(|(_,b)|{-(*b as i32)}); //minus for 2nd, no minus for 1st
     println!("{}", saved.pop().unwrap().0 * saved.pop().unwrap().0 * saved.pop().unwrap().0);
 }
